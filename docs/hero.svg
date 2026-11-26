@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<rect width="900" height="420" fill="#0b1220"/>
+<rect x="0" y="0" width="900" height="6" fill="#0ea5e9"/>
+<text x="40" y="58" font-size="26" font-weight="700" fill="#e6edf7">Claude Teams Rollout Kit: 60 Days, 5 Stages</text>
+<text x="40" y="92" font-size="18" fill="#93a4bf">From purchase to daily use for Sales, Operations, Customer Service and Accounting</text>
+<polygon points="40,130 190,130 210,230 190,330 40,330" fill="#162036" stroke="#0ea5e9" stroke-width="2"/>
+<text x="70" y="170" font-size="32" font-weight="800" fill="#0ea5e9">1</text>
+<text x="70" y="215" font-size="20" font-weight="700" fill="#e6edf7">Foundation</text>
+<text x="70" y="250" font-size="17" fill="#e6edf7">Leaders, admin</text>
+<text x="70" y="300" font-size="16" fill="#93a4bf">Days 1 to 7</text>
+<polygon points="204,130 354,130 374,230 354,330 204,330 224,230" fill="#162036" stroke="#0ea5e9" stroke-width="2"/>
+<text x="234" y="170" font-size="32" font-weight="800" fill="#0ea5e9">2</text>
+<text x="234" y="215" font-size="20" font-weight="700" fill="#e6edf7">First Wins</text>
+<text x="234" y="250" font-size="17" fill="#e6edf7">Pilot staff</text>
+<text x="234" y="300" font-size="16" fill="#93a4bf">Days 8 to 14</text>
+<polygon points="368,130 518,130 538,230 518,330 368,330 388,230" fill="#162036" stroke="#0ea5e9" stroke-width="2"/>
+<text x="398" y="170" font-size="32" font-weight="800" fill="#0ea5e9">3</text>
+<text x="398" y="215" font-size="20" font-weight="700" fill="#e6edf7">Habit</text>
+<text x="398" y="250" font-size="17" fill="#e6edf7">Daily use</text>
+<text x="398" y="300" font-size="16" fill="#93a4bf">Days 15 to 21</text>
+<polygon points="532,130 682,130 702,230 682,330 532,330 552,230" fill="#162036" stroke="#0ea5e9" stroke-width="2"/>
+<text x="562" y="170" font-size="32" font-weight="800" fill="#0ea5e9">4</text>
+<text x="562" y="215" font-size="20" font-weight="700" fill="#e6edf7">Measure</text>
+<text x="562" y="250" font-size="17" fill="#e6edf7">Day 30 check</text>
+<text x="562" y="300" font-size="16" fill="#93a4bf">Days 22 to 30</text>
+<polygon points="696,130 846,130 866,230 846,330 696,330 716,230" fill="#162036" stroke="#f97316" stroke-width="2"/>
+<text x="726" y="170" font-size="32" font-weight="800" fill="#f97316">5</text>
+<text x="726" y="215" font-size="20" font-weight="700" fill="#e6edf7">Keep It</text>
+<text x="726" y="250" font-size="17" fill="#e6edf7">From fading</text>
+<text x="726" y="300" font-size="16" fill="#93a4bf">Days 31 to 60</text>
+<text x="40" y="388" font-size="18" fill="#93a4bf">Built from a live rollout at Asian Tigers Philippines.</text>
+<text x="860" y="388" font-size="18" text-anchor="end" fill="#0ea5e9" font-weight="600">gaps2gains.com</text>
+
+</svg>

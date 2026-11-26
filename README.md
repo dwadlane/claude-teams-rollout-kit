@@ -1,5 +1,9 @@
 # Claude Teams Rollout Kit
 
+Built by Gaps2Gains. We cut a moving company's inquiry reply time from 13.8 hours to 9 seconds. [Book a Free Discovery Call](https://gaps2gains.com/diagnosis)
+
+![Claude Teams Rollout Kit: the 60-day rollout in 5 stages](docs/hero.svg)
+
 Everything a service business needs to roll out Claude to its staff and have them still using it at day 60: admin setup, department Projects, ready-made Skills, a 60-day plan, and the scorecard to prove it paid off.
 
 Built by [Gaps2Gains](https://gaps2gains.com) from our Claude Teams rollout at **Asian Tigers Philippines**, a moving and storage company with Sales, Operations, Customer Service and Accounting teams on Microsoft 365.
